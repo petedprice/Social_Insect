@@ -1,2 +1,1 @@
-4 1
-((P_col,N_mel),A_pla,T_gut);
+((LMAL#1,LALB),LLEU,AVIR);
